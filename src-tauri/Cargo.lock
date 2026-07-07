@@ -1009,7 +1009,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "falcon-voca-tauri"
+name = "falcon-listening-tauri"
 version = "0.1.16"
 dependencies = [
  "serde",

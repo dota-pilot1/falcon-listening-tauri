@@ -11,7 +11,7 @@ import { ListeningPlayerView } from "../pages/listening-play/ui/ListeningPlayerV
 import { useAppUpdate } from "../shared/lib/useAppUpdate";
 import { AppUpdatePanel } from "../shared/ui/AppUpdatePanel";
 
-const appVersion = "0.1.15";
+const appVersion = "0.1.16";
 
 type ConnectionStatus = "checking" | "online" | "offline";
 type AppUpdateControls = ReturnType<typeof useAppUpdate>;
