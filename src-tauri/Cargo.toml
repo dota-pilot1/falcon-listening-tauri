@@ -1,6 +1,6 @@
 [package]
 name = "falcon-listening-tauri"
-version = "0.1.17"
+version = "0.1.18"
 description = "Falcon Listening desktop app"
 authors = ["Falcon Listening"]
 edition = "2021"
